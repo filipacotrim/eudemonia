@@ -34,13 +34,13 @@ export default function Header({ currentPage, setCurrentPage, isMenuOpen, setIsM
         >
               <button
                   type="button"
-                  className="sm:hidden"
+                  className="relative z-10 sm:hidden"
                   aria-label={isMenuOpen ? "Close menu" : "Open menu"}
                   aria-expanded={isMenuOpen}
                   aria-controls="mobile-navigation"
                   onClick={() => setIsMenuOpen(!isMenuOpen)}
               >
-              <img src={"/menu.svg"} alt={'menu'} style={{height: "24px", width: "24px", top: 0}} />
+              <img src={"/menu.svg"} alt={'menu'} style={{height: "24px", width: "24px", top: 0, cursor: "pointer"}} />
 
             </button>
             {isMobile && !isMenuOpen &&
